@@ -1,0 +1,1 @@
+import {Router} from "express"; import protect from "../middleware/authMiddleware.js"; import {summary} from "../controllers/analyticsController.js"; const r=Router(); r.get("/summary",protect,summary); export default r;
